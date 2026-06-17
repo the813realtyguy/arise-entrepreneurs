@@ -1,0 +1,541 @@
+{
+  "intro": "To advance you must choose ONE positive option (👍) and ONE negative (👎). Seems hard or unfair? Well… such is life.",
+  "types": {
+    "p": {
+      "name": "The Artist",
+      "blurb": "Creative / Artistic",
+      "desc": "Highly creative, expressive, original, independent and open-minded. Values the creative arts — design, music, writing, performance. Inspires others with creative energy but can be sensitive to rigid rules and micromanagement."
+    },
+    "g": {
+      "name": "The Organizer",
+      "blurb": "Organized / Conventional",
+      "desc": "Orderly, detail-oriented, dependable and efficient. Great with records, numbers and systems; follows plans and procedures meticulously. Brings order to chaos and stability to a team."
+    },
+    "c": {
+      "name": "The Entrepreneur",
+      "blurb": "Persuasive / Enterprising",
+      "desc": "Charismatic, energetic, ambitious, sociable and persuasive. Strong at leading people and selling ideas. Goal-oriented and confident — thrives when building, pitching and driving things forward."
+    },
+    "r": {
+      "name": "The Thinker",
+      "blurb": "Analytical / Investigative",
+      "desc": "Precise, analytical, curious and intellectual. Loves understanding and solving science and math problems. Excellent at problem-solving and working through complex, logical challenges."
+    },
+    "o": {
+      "name": "The Producer",
+      "blurb": "Practical / Realistic",
+      "desc": "Practical, grounded, mechanically inclined and very reliable. Skilled and efficient with hands-on, physical and technical tasks involving tools, machines, plants or animals."
+    },
+    "b": {
+      "name": "The Humanitarian",
+      "blurb": "Helpful / Social",
+      "desc": "Helpful, empathetic, friendly, trustworthy and patient. Motivated by teaching, counseling, caring for and informing others. Thrives in supportive, team-oriented cultures."
+    }
+  },
+  "axes": {
+    "EI": {
+      "pos": "X",
+      "neg": "I",
+      "X": {
+        "name": "Extroverted",
+        "desc": "You gain energy from people — making friends, working in teams, turning a flat moment into a good one. Watch for coming on too strong.",
+        "biz": "You'll be the face and the closer — lead with anything that needs pitching, networking and being out front with customers."
+      },
+      "I": {
+        "name": "Introverted",
+        "desc": "You have a quiet, inner strength and make thoughtful decisions, preferring focus and a few close relationships. Remember to voice your opinions.",
+        "biz": "You'll do your best work heads-down — let content, referrals and solid systems do your selling instead of constant in-person hustle."
+      }
+    },
+    "PV": {
+      "pos": "P",
+      "neg": "V",
+      "P": {
+        "name": "Pragmatic",
+        "desc": "You see things as they are and solve problems fast and simply. Great at execution — just leave room for long-term vision and experimentation.",
+        "biz": "Start lean and revenue-first: launch a simple version, get paying customers fast, then refine."
+      },
+      "V": {
+        "name": "Visionary",
+        "desc": "You think many steps ahead and imagine the best outcome of an idea. Powerful — as long as you pair the vision with realistic, measurable plans.",
+        "biz": "Aim bigger and tell the story — pick the idea with the most room to scale, and pair up with a numbers person."
+      }
+    },
+    "LE": {
+      "pos": "L",
+      "neg": "E",
+      "L": {
+        "name": "Logical",
+        "desc": "You separate emotion from decisions and weigh outcomes neutrally. Valuable in high-stakes calls — leave room for empathy too.",
+        "biz": "Compete on data, pricing and quality — let the numbers and the results do the talking."
+      },
+      "E": {
+        "name": "Empathic",
+        "desc": "You read what others feel and factor it into your decisions. A real strength — just keep room for rational, detached judgement under pressure.",
+        "biz": "Compete on relationships and service — your edge is loyalty, word-of-mouth and truly getting the customer."
+      }
+    },
+    "SR": {
+      "pos": "S",
+      "neg": "R",
+      "S": {
+        "name": "Structured",
+        "desc": "You like rules, order and getting details exactly right. Excellent where compliance matters — stay flexible about people and change.",
+        "biz": "Build on repeatable systems and SOPs — the kind of business clients trust to get it right every single time."
+      },
+      "R": {
+        "name": "Relaxed",
+        "desc": "You stay loose, reduce stress and go with the flow. Great for morale — just guard your deadlines and follow-through.",
+        "biz": "Keep it flexible and project-based — great for creative or seasonal work; just lock in some deadline discipline."
+      }
+    }
+  },
+  "prompts": {
+    "love": "Which would you LOVE the most — and which one the least?",
+    "good": "Even if you HATED it… which would you do BEST, and which one the WORST?",
+    "person": "Which statement represents you BEST — and which one WORST?",
+    "needs": "Even if you were BAD at it… which would you rather do the MOST, and which the LEAST?"
+  },
+  "knowledge": [
+    "g|Administration and Management|Sign checks for different payments",
+    "c|Administration and Management|Follow the progress of a project, to ensure that it is completed on time",
+    "c|Administration and Management|Manage a company with a $10 million budget",
+    "o|Biology|Feed small farm animals and pets",
+    "r|Biology|Investigate the effects of pollution on marine plants and animals",
+    "r|Biology|Isolate and identify a new virus",
+    "p|Building and Construction|Identify the proper type of wood to build a new deck",
+    "o|Building and Construction|Repair a water pipe leaking from the ceiling",
+    "o|Building and Construction|Construct a high-rise office tower",
+    "o|Chemistry|Mix baking soda and water to make invisible ink",
+    "r|Chemistry|Use the proper concentration of chlorine to disinfect water",
+    "r|Chemistry|Develop a safe commercial cleaner",
+    "g|Clerical|File correspondence alphabetically",
+    "g|Clerical|Type at least 30 words per minute using a computer",
+    "g|Clerical|Organize a storage system for company forms",
+    "p|Communications and Media|Record a short documentary using my cell phone",
+    "p|Communications and Media|Be a radio announcer",
+    "p|Communications and Media|Write a novel",
+    "g|Computers and Electronics|Operate a video projector to watch a pre-recorded training tape",
+    "g|Computers and Electronics|Change the layout and font of a text document",
+    "g|Computers and Electronics|Make a fully functional and interactive website",
+    "g|Customer and Personal Service|Process laundry or dry-cleaning orders and payments",
+    "o|Customer and Personal Service|Assist a person supervising 10 children at a day care",
+    "o|Customer and Personal Service|Respond to a citizen's request for assistance after a major disaster",
+    "p|Design|Draw multiple parallel straight lines",
+    "p|Design|Draw plans for remodeling a kitchen",
+    "p|Design|Develop detailed plans for a high-rise office building",
+    "g|Economics and Accounting|Reply to billing questions from credit card customers",
+    "g|Economics and Accounting|Develop financial investment programs for individual clients",
+    "g|Economics and Accounting|Keep a major corporation's financial records",
+    "c|Education and Training|Teach someone how to bowl",
+    "c|Education and Training|Lead a quality improvement seminar",
+    "c|Education and Training|Create a training program for new employees",
+    "o|Engineering and Technology|Install a door lock",
+    "p|Engineering and Technology|Design a more stable grocery cart",
+    "p|Engineering and Technology|Anticipate the impact of weather when designing a bridge",
+    "g|English Language|Write a thank you note",
+    "p|English Language|Edit a feature article in a local newspaper",
+    "b|English Language|Teach a linguistics class in college",
+    "p|Fine Arts|Attend a popular music concert",
+    "p|Fine Arts|Act a minor part in a local theater play",
+    "p|Fine Arts|Design an artistic stand in a major trade show",
+    "o|Food Production|Cultivate an herb box in the kitchen",
+    "o|Food Production|Operate a commercial fishing boat",
+    "o|Food Production|Be in charge of a 100,000 acre farm",
+    "p|Foreign Language|Say please and thank you in a foreign language",
+    "p|Foreign Language|Ask directions in a foreign city",
+    "p|Foreign Language|Write a review about a book written in a foreign language",
+    "g|Geography|Know the capitals of at least 3 countries",
+    "r|Geography|Identify Finland in a world map",
+    "r|Geography|Make a map of the world showing mountains, deserts, and rivers",
+    "r|History and Archeology|Attend a national history class",
+    "r|History and Archeology|Teach local history to young children",
+    "r|History and Archeology|Determine the age of bones for placing them in fossil history",
+    "b|Law and Government|Register to vote in a national election",
+    "c|Law and Government|Prepare documents and title papers for the purchase of a new house",
+    "b|Law and Government|Serve as a judge in a federal court",
+    "g|Mathematics|Add or subtract two numbers",
+    "g|Mathematics|Analyze data to determine areas with the highest sales",
+    "g|Mathematics|Derive a complex mathematical equation",
+    "o|Mechanical|Change the filters in a vacuum cleaner or an air conditioner",
+    "o|Mechanical|Replace a valve on a steam pipe",
+    "o|Mechanical|Overhaul an airplane jet engine",
+    "o|Medicine and Dentistry|Use a gauze or a band-aid correctly",
+    "o|Medicine and Dentistry|Drill, clean and fill a tooth cavity",
+    "o|Medicine and Dentistry|Perform open heart surgery",
+    "c|Personnel and Human Resources|Fill out a medical insurance form",
+    "c|Personnel and Human Resources|Interview applicants for an executive assistant position",
+    "c|Personnel and Human Resources|Design a new personnel selection and promotion system for the army",
+    "r|Philosophy and Theology|Watch a television program on family values",
+    "r|Philosophy and Theology|Understand another culture's religious practices",
+    "r|Philosophy and Theology|Criticize the teachings of major philosophers",
+    "o|Physics|Force open a wooden box with a crow bar",
+    "r|Physics|Calculate water pressure through a pipe",
+    "p|Physics|Design a cleaner burning gasoline engine",
+    "o|Production and Processing|Unpack a television and later place it back into its box",
+    "o|Production and Processing|Supervise an appliance assembly line",
+    "c|Production and Processing|Manage an international shipping company distribution center",
+    "b|Psychology|Supervise several children on a playground",
+    "b|Psychology|Understand the impact of alcohol on human responses",
+    "b|Psychology|Treat a person with severe mental illness",
+    "o|Public and Private Safety|Make sure everyone on the bus or plane wears their seatbelt",
+    "r|Public and Private Safety|Inspect a construction site for safety violations",
+    "o|Public and Private Safety|Direct a military operation",
+    "c|Sales and Marketing|Sell cakes at a bake sale",
+    "c|Sales and Marketing|Call a list of clients to introduce them to a new product line",
+    "c|Sales and Marketing|Develop a marketing plan for a nationwide telephone system",
+    "r|Sociology and Anthropology|Make a pamphlet about cultural differences",
+    "p|Sociology and Anthropology|Create a new theory about the development of civilizations",
+    "b|Sociology and Anthropology|Identify the provenance of a recently discovered museum heirloom",
+    "g|Telecommunications|Dial a phone number",
+    "o|Telecommunications|Install a satellite television dish",
+    "r|Telecommunications|Develop a new, world-wide telecommunications network",
+    "b|Therapy and Counseling|Apply ice on a sprained ankle",
+    "b|Therapy and Counseling|Provide job counseling to the unemployed",
+    "b|Therapy and Counseling|Counsel an abused child",
+    "o|Transportation|Find the best route for my destination, at a subway station",
+    "o|Transportation|Steer a large freighter through a busy harbor",
+    "g|Transportation|Coordinate air traffic at busy airports"
+  ],
+  "activities": [
+    "r|Analyzing Data or Information|Determine the location of a lost order",
+    "r|Analyzing Data or Information|Determine the interest cost to finance a new building",
+    "r|Analyzing Data or Information|Analyze the cost of medical care services for all hospitals in the country",
+    "b|Assisting and Caring for Others|Help a coworker complete an assignment",
+    "b|Assisting and Caring for Others|Assist a stranded traveler in finding lodging",
+    "b|Assisting and Caring for Others|Care for seriously injured persons in an emergency room",
+    "b|Coaching and Developing Others|Show a coworker how to operate a piece of equipment",
+    "b|Coaching and Developing Others|Provide on the job training for clerical workers",
+    "b|Coaching and Developing Others|Coach a college athletic team",
+    "c|Communicating with Persons Outside Organization|Have brief encounters with people outside the organization",
+    "c|Communicating with Persons Outside Organization|Make standard presentations about available services",
+    "c|Communicating with Persons Outside Organization|Prepare or deliver press releases",
+    "r|Communicating with Supervisors, Peers, or Subordinates|Write brief notes to others",
+    "r|Communicating with Supervisors, Peers, or Subordinates|Report the results of a sales meeting to a supervisor",
+    "r|Communicating with Supervisors, Peers, or Subordinates|Create a videotaped presentation of a company's internal policies",
+    "o|Controlling Machines and Processes|Operate a cash register",
+    "o|Controlling Machines and Processes|Operate a drilling rig",
+    "o|Controlling Machines and Processes|Operate a precision milling machine",
+    "c|Coordinating the Work and Activities of Others|Exchange information during a shift change",
+    "c|Coordinating the Work and Activities of Others|Organize the cleanup crew after a major sporting event",
+    "c|Coordinating the Work and Activities of Others|Act as general contractor for building a large industrial complex",
+    "c|Developing and Building Teams|Encourage two coworkers to stick with a tough assignment",
+    "c|Developing and Building Teams|Lead an assembly team in an automobile plant",
+    "c|Developing and Building Teams|Lead a large team to design and build a new aircraft",
+    "r|Developing Objectives and Strategies|Plan the holiday schedule for an airline workforce",
+    "r|Developing Objectives and Strategies|Develop the plan to complete the merger of two organizations over a 3-year period",
+    "r|Developing Objectives and Strategies|Develop a 10-year business plan for an organization",
+    "r|Documenting/Recording Information|Register the weights of trucks that use the highways",
+    "r|Documenting/Recording Information|Document the results of a crime scene investigation",
+    "r|Documenting/Recording Information|Maintain information about the use of orbiting satellites for private industry communications",
+    "o|Drafting & Specifying Technical Devices|Specify the lighting for a work area",
+    "o|Drafting & Specifying Technical Devices|Specify the furnishings for a new school",
+    "o|Drafting & Specifying Technical Devices|Draw the electronic circuitry for a high-speed scientific computer",
+    "b|Establishing & Maintaining Relationships|Exchange greetings with a coworker",
+    "b|Establishing & Maintaining Relationships|Maintain good working relationships with almost all coworkers and clients",
+    "b|Establishing & Maintaining Relationships|Gain cooperation from a culturally diverse group of executives who are hostile to your company",
+    "r|Estimating Quantifiable Characteristics|Estimate the size of household furnishings to be crated",
+    "r|Estimating Quantifiable Characteristics|Estimate the time required to evacuate a city in the event of a major disaster",
+    "r|Estimating Quantifiable Characteristics|Estimate the amount of natural resources that lie beneath the world's oceans",
+    "r|Evaluating Information for Compliance|Review forms for completeness",
+    "r|Evaluating Information for Compliance|Evaluate a complicated insurance claim for compliance with policy terms",
+    "r|Evaluating Information for Compliance|Make a ruling in court on a complicated motion",
+    "r|Getting Information|Follow a standard blueprint",
+    "r|Getting Information|Review a budget",
+    "r|Getting Information|Study international tax laws",
+    "c|Guiding, Directing & Motivating Subordinates|Work occasionally as a backup supervisor",
+    "c|Guiding, Directing & Motivating Subordinates|Supervise a small number of subordinates in a well-paid industry",
+    "c|Guiding, Directing & Motivating Subordinates|Manage a severely downsized unit",
+    "o|Handling and Moving Objects|Change settings on copy machines",
+    "o|Handling and Moving Objects|Arrange books in a library",
+    "o|Handling and Moving Objects|Load boxes on an assembly line",
+    "r|Identifying Objects, Actions, and Events|Test an automobile transmission",
+    "r|Identifying Objects, Actions, and Events|Judge the acceptability of food products",
+    "r|Identifying Objects, Actions, and Events|Determine the reaction of a virus to a new drug",
+    "o|Inspecting Equipment, Structures, or Material|Check that doors to building are locked",
+    "o|Inspecting Equipment, Structures, or Material|Inspect equipment in a chemical processing plant",
+    "o|Inspecting Equipment, Structures, or Material|Inspect a nuclear reactor",
+    "r|Interacting With Computers|Enter employee information into a computer database",
+    "r|Interacting With Computers|Write software for keeping track of parts in inventory",
+    "r|Interacting With Computers|Set up a new computer system for a large multinational company",
+    "r|Interpreting the Meaning of Information|Interpret a blood pressure reading",
+    "r|Interpreting the Meaning of Information|Interpret how foreign tax laws apply to U.S. exports",
+    "r|Interpreting the Meaning of Information|Interpret a complex experiment in physics for general audiences",
+    "c|Judging the Qualities of Things or People|Determine whether to remove a tree that has been damaged",
+    "c|Judging the Qualities of Things or People|Determine the value of property lost in a fire",
+    "c|Judging the Qualities of Things or People|Establish the value of a recently discovered ancient art work",
+    "r|Making Decisions and Solving Problems|Determine the meal selection for a cafeteria",
+    "r|Making Decisions and Solving Problems|Select the location for a major department store",
+    "r|Making Decisions and Solving Problems|Make the final decision about a company's 5-year plan",
+    "r|Monitor Processes, Materials, or Surroundings|Check if the bread baking inside the oven is done",
+    "r|Monitor Processes, Materials, or Surroundings|Test electrical circuits",
+    "r|Monitor Processes, Materials, or Surroundings|Check the status of a patient in critical medical care",
+    "c|Monitoring and Controlling Resources|Work as a housekeeper responsible for keeping track of linens",
+    "c|Monitoring and Controlling Resources|Work as a chef responsible for ordering food for the menu",
+    "c|Monitoring and Controlling Resources|Serve as a financial executive in charge of a large company's budget",
+    "o|Operating Vehicles or Equipment|Drive a car",
+    "o|Operating Vehicles or Equipment|Drive an 18-wheel tractor-trailer",
+    "o|Operating Vehicles or Equipment|Hover a helicopter in strong wind",
+    "c|Organizing, Planning & Prioritizing Work|Organize a work schedule that is repetitive and easy to plan",
+    "c|Organizing, Planning & Prioritizing Work|Plan and organize your own activities that often change",
+    "c|Organizing, Planning & Prioritizing Work|Prioritize and plan multiple tasks several months ahead",
+    "c|Performing Administrative Activities|Complete routine paperwork on standard forms",
+    "c|Performing Administrative Activities|Complete tax forms required of self-employed people",
+    "c|Performing Administrative Activities|Work as the benefits and compensations director for a large computer sales organization",
+    "b|Performing for / Working with the Public|Tend a highway toll booth",
+    "b|Performing for / Working with the Public|Sell shoes in a popular shoe store",
+    "b|Performing for / Working with the Public|Perform a monologue on national TV",
+    "o|Performing General Physical Activities|Walk between work stations in a small office",
+    "o|Performing General Physical Activities|Paint the outside of a house",
+    "o|Performing General Physical Activities|Climb up and down poles to install electricity",
+    "r|Processing Information|Tabulate the costs of parcel deliveries",
+    "r|Processing Information|Calculate the adjustments for insurance claims",
+    "r|Processing Information|Compile data for a complex scientific report",
+    "r|Providing Consultation and Advice|Work in a position that occasionally requires briefly advising others",
+    "r|Providing Consultation and Advice|Recommend a new software package to increase operational efficiency",
+    "r|Providing Consultation and Advice|Provide ideas for changing an organization to increase profitability",
+    "o|Repairing & Maintaining Electronic Equipment|Change the television settings to improve picture and sound quality",
+    "o|Repairing & Maintaining Electronic Equipment|Make repairs by removing and replacing circuit boards",
+    "o|Repairing & Maintaining Electronic Equipment|Use complex test equipment to calibrate electronic equipment",
+    "o|Repairing & Maintaining Mechanical Equipment|Make simple, external adjustments to a door hinge with ordinary hand tools",
+    "o|Repairing & Maintaining Mechanical Equipment|Take apart and put together a wind up toy",
+    "o|Repairing & Maintaining Mechanical Equipment|Overhaul a power plant turbine",
+    "c|Resolving Conflicts and Negotiating|Apologize to a customer who complains about waiting too long",
+    "c|Resolving Conflicts and Negotiating|Get two subordinates to agree about vacation schedules",
+    "c|Resolving Conflicts and Negotiating|Negotiate a major labor-management contract",
+    "c|Scheduling Work and Activities|Make appointments for patients using a predetermined schedule",
+    "c|Scheduling Work and Activities|Prepare the work schedule for salesclerks in a large retail store",
+    "c|Scheduling Work and Activities|Schedule a complex conference program with multiple, parallel sessions",
+    "c|Selling or Influencing Others|Convince a coworker to assist with an assignment",
+    "c|Selling or Influencing Others|Deliver standard arguments or sales pitches to convince others to buy popular products",
+    "c|Selling or Influencing Others|Deliver major sales campaign in a new market",
+    "c|Staffing Organizational Units|Work in a position that has minimal staffing requirements",
+    "c|Staffing Organizational Units|Interview candidates for a sales position and make hiring recommendations",
+    "c|Staffing Organizational Units|Direct a large recruiting and employment program for a large international manufacturing organization",
+    "p|Thinking Creatively|Change the spacing on a printed report",
+    "p|Thinking Creatively|Adapt popular music for a high school marching band",
+    "p|Thinking Creatively|Create new computer software",
+    "b|Training and Teaching Others|Give coworkers brief instructions on a simple procedural change",
+    "b|Training and Teaching Others|Teach a social sciences course to high school students",
+    "b|Training and Teaching Others|Develop and conduct training programs for a medical school",
+    "r|Updating and Using Relevant Knowledge|Keep up with price changes in a small retail store",
+    "r|Updating and Using Relevant Knowledge|Keep current on changes in maintenance procedures for repairing sports cars",
+    "r|Updating and Using Relevant Knowledge|Learn information related to a complex and rapidly changing technology"
+  ],
+  "personality": [
+    "X|A trait of mine|I'm good with words and have strong communication skills",
+    "X|A trait of mine|I'm good at persuading and convincing people of what I say",
+    "X|A trait of mine|I'm comfortable and confident when voicing my views and opinions",
+    "X|A trait of mine|I can identify the strengths and weaknesses in people around me",
+    "X|A trait of mine|I feel comfortable assigning tasks and responsibilities to others",
+    "V|A trait of mine|I can get back to normal very quickly after a problem or crisis",
+    "V|A trait of mine|I'm very receptive to a wide variety of ideas, arguments and constructive criticism",
+    "V|A trait of mine|I can suppress restlessness or annoyance when confronted with delay",
+    "V|A trait of mine|I do not stress easily and I can stay levelheaded during a crisis",
+    "V|A trait of mine|I'm able to adapt to new situations and look for alternatives when confronting problems",
+    "E|A trait of mine|I'm always there for you and will assist you if you need my help",
+    "E|A trait of mine|I enjoy working in a team setting",
+    "E|A trait of mine|I'm friendly, easy to work with and hate confrontation",
+    "E|A trait of mine|I can understand the feelings of people around me and share their joy or sadness",
+    "E|A trait of mine|I would rather tell a white lie than be hurtful and brutally honest to someone",
+    "I|A trait of mine|I'm self-motivated and pursue my goals regardless of setbacks and failures",
+    "I|A trait of mine|I can make myself work hard or behave in a particular way for months or even years",
+    "I|A trait of mine|I prefer making my own decisions and working with as little supervision as possible",
+    "I|A trait of mine|I can complete any task without help, using my own knowledge and resources",
+    "I|A trait of mine|I prefer working alone whenever possible",
+    "P|A trait of mine|I'm driven to succeed even if that means taking risks",
+    "P|A trait of mine|Nothing can distract me once I focus my attention on something",
+    "P|A trait of mine|I like winning and thriving under pressure",
+    "P|A trait of mine|I am able to work steadily for long and hard hours",
+    "P|A trait of mine|I would like to be the best at what I do, that's why I train and work my hardest",
+    "S|A trait of mine|I'm very careful and pay attention to the small details in a given task",
+    "S|A trait of mine|I work best with a detailed structure and following instructions for a process",
+    "S|A trait of mine|I'm a perfectionist, and love doing things always in a certain way",
+    "S|A trait of mine|I love making plans, following schedules and keeping everything in its right place",
+    "S|A trait of mine|I'm great at time management and always finish my tasks on time",
+    "R|A trait of mine|I love solving unexpected problems and making fast decisions",
+    "R|A trait of mine|I'm inventive in my work process and use every tool at hand",
+    "R|A trait of mine|I am innovative and can think of unusual solutions and alternatives",
+    "R|A trait of mine|I'm eager to learn and experiment, even if that means breaking rules",
+    "R|A trait of mine|There is a lot of reasoning behind my decisions, even trivial ones",
+    "L|A trait of mine|I always tell the truth when I'm asked about something",
+    "L|A trait of mine|I always act according to ethical values and principles",
+    "L|A trait of mine|People put their trust in me because I try to never let them down",
+    "L|A trait of mine|I believe in being straightforward even if it is hurtful to others",
+    "L|A trait of mine|I recognize and accept my mistakes",
+    "X|When I have to lead a team|I make sure that everyone listens and accepts my opinion over everyone else's",
+    "P|When I have to lead a team|I try to do things in the simplest, most practical and uncomplicated way",
+    "L|When I have to lead a team|As soon as someone finishes their task, I'd let them leave, even if others are struggling",
+    "R|When I have to lead a team|I want everyone to contribute with their own ideas",
+    "X|If I worked in a clothing store|I would ask customers what they're looking for and take them to the right section",
+    "P|If I worked in a clothing store|I would take care of payments and package the goods behind the counter",
+    "E|If I worked in a clothing store|I would stay in the fitting rooms and help customers choose what looks best",
+    "S|If I worked in a clothing store|I would make sure clothes are neatly folded and sorted by size",
+    "X|If a friend were feeling down|I would call our mutual friends so we could all visit them at the same time",
+    "P|If a friend were feeling down|I would talk about being down to earth — there's good and bad in life",
+    "E|If a friend were feeling down|I would concentrate on listening and understanding everything they feel",
+    "S|If a friend were feeling down|I would visit, but I would not be able to stay all day, just for a while",
+    "I|On a simple but creative weekend project|I would rather rush it and be done today, even if someone offered help",
+    "V|On a simple but creative weekend project|I would let my imagination fly and deliver something out of the ordinary",
+    "L|On a simple but creative weekend project|Before starting I would think carefully and consider each step to follow",
+    "R|On a simple but creative weekend project|Since I have total freedom, I'd do it in my free time without rushing",
+    "X|With little time left on a team project|I would ask more people for help, even if there were more mistakes",
+    "P|With little time left on a team project|I would focus on perfecting the part assigned to me",
+    "E|With little time left on a team project|I would try to avoid conflicts and, if necessary, finish everything myself",
+    "R|With little time left on a team project|I would contact the boss or customer and negotiate extra time",
+    "I|When it comes to conversations|It's more common for someone to interrupt me than for me to interrupt them",
+    "V|When it comes to conversations|I like to talk about projects and dreams for the future",
+    "L|When it comes to conversations|I correct people when they make a grammatical error or use wrong information",
+    "R|When it comes to conversations|I like to talk about anything to avoid awkward silences",
+    "X|Asked to play a sport I don't practice|I accept, to have fun with my colleagues… even if we lose",
+    "V|Asked to play a sport I don't practice|I immediately imagine how good it would feel to be champions",
+    "E|Asked to play a sport I don't practice|I wouldn't accept since I'd let the team down or make them lose",
+    "S|Asked to play a sport I don't practice|I'd rather be the referee, spend time with friends and make sure no one cheats",
+    "I|When I exercise in a gym|I prefer exercising alone, but following my coach or an established routine",
+    "V|When I exercise in a gym|I like wearing headphones and imagining I'm somewhere else",
+    "L|When I exercise in a gym|Whenever I can, I connect my music to the speakers and raise the rhythm",
+    "R|When I exercise in a gym|I don't really have a routine nor am I rigorous in the exercises",
+    "I|Whenever I get a day off|I like completely disconnecting from the world and being alone",
+    "P|Whenever I get a day off|I take the opportunity to complete pending or important tasks",
+    "E|Whenever I get a day off|I try contacting relatives or friends I haven't seen for a long time",
+    "S|Whenever I get a day off|I try keeping the phone at hand in case someone needs me",
+    "I|When two friends are arguing|I prefer not getting involved, they can solve their own issues",
+    "E|When two friends are arguing|I ask them to talk about how each one feels and what they want to achieve",
+    "L|When two friends are arguing|I listen, evaluate their arguments objectively, and decide who is right",
+    "S|When two friends are arguing|I make sure each one recognizes their own mistakes and moves on"
+  ],
+  "businesses": {
+    "p": [
+      {
+        "name": "Brand & design studio",
+        "desc": "Logos, brand identity and marketing visuals for small businesses."
+      },
+      {
+        "name": "Content creation studio",
+        "desc": "Photo, video and social content as a service for local brands and creators."
+      },
+      {
+        "name": "Space-styling service",
+        "desc": "Interior styling, home staging or event design for homes and businesses."
+      },
+      {
+        "name": "Handmade product line",
+        "desc": "Original art, apparel or decor sold online (Etsy/Shopify) and at markets."
+      },
+      {
+        "name": "Creative workshops & courses",
+        "desc": "Teach art, music, writing or design in person or as online classes."
+      }
+    ],
+    "g": [
+      {
+        "name": "Bookkeeping service",
+        "desc": "Invoicing, reconciliations and monthly books for small businesses."
+      },
+      {
+        "name": "Professional organizing",
+        "desc": "Declutter and set up systems for homes, offices and move-ins."
+      },
+      {
+        "name": "Virtual assistant / ops agency",
+        "desc": "Admin, scheduling and back-office support on retainer."
+      },
+      {
+        "name": "Tax prep & document service",
+        "desc": "Seasonal tax filing and records management for individuals and SMBs."
+      },
+      {
+        "name": "Event & logistics coordination",
+        "desc": "Plan and run weddings, conferences and corporate events end-to-end."
+      }
+    ],
+    "c": [
+      {
+        "name": "Sales & lead-gen agency",
+        "desc": "Generate and close leads for other businesses on commission or retainer."
+      },
+      {
+        "name": "Real estate / property flipping",
+        "desc": "Brokerage, wholesaling or buy-renovate-sell investing."
+      },
+      {
+        "name": "Franchise ownership",
+        "desc": "Operate a proven franchise model and grow to multiple units."
+      },
+      {
+        "name": "Marketing consultancy",
+        "desc": "Strategy, ads and growth campaigns for local and online businesses."
+      },
+      {
+        "name": "E-commerce / reseller brand",
+        "desc": "Source and sell products online with strong marketing and offers."
+      }
+    ],
+    "r": [
+      {
+        "name": "Data & analytics consultancy",
+        "desc": "Turn business data into dashboards, insights and decisions."
+      },
+      {
+        "name": "Software / app studio",
+        "desc": "Build web or mobile tools for niche problems and clients."
+      },
+      {
+        "name": "Market research service",
+        "desc": "Competitive intel, surveys and feasibility studies for founders."
+      },
+      {
+        "name": "Financial analysis advisory",
+        "desc": "Modeling, forecasting and investment analysis for SMBs and investors."
+      },
+      {
+        "name": "Technical online courses",
+        "desc": "Teach coding, data or analysis through structured paid programs."
+      }
+    ],
+    "o": [
+      {
+        "name": "Home services company",
+        "desc": "Handyman, HVAC, plumbing or electrical work with a small crew."
+      },
+      {
+        "name": "Landscaping & lawn care",
+        "desc": "Recurring maintenance plus design and install projects."
+      },
+      {
+        "name": "Custom fabrication shop",
+        "desc": "Woodworking, welding or 3D-printing made-to-order products."
+      },
+      {
+        "name": "Mobile auto detailing / repair",
+        "desc": "On-location car care and light repair on a route schedule."
+      },
+      {
+        "name": "Food production / food truck",
+        "desc": "Catering, packaged goods or a mobile food concept."
+      }
+    ],
+    "b": [
+      {
+        "name": "Coaching & wellness practice",
+        "desc": "Life, career or wellness coaching for individuals and groups."
+      },
+      {
+        "name": "Tutoring & test prep",
+        "desc": "One-on-one or small-group academic help and prep courses."
+      },
+      {
+        "name": "Home & senior care service",
+        "desc": "Companion or daily-living support staffed and scheduled by you."
+      },
+      {
+        "name": "Community program / nonprofit",
+        "desc": "Mission-driven program funded by grants, donors or sponsors."
+      },
+      {
+        "name": "Corporate training consultancy",
+        "desc": "Team workshops on communication, leadership and culture."
+      }
+    ]
+  }
+}
